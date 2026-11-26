@@ -5,6 +5,8 @@ One line about the deadline that moved again: at this point it is
 less a deadline and more a suggestion with a calendar invite. The
 project is fine. The calendar is lying.
 
+A deadline that moves is not a deadline, and the line had to say so without blaming anyone -- the calendar invite takes the blame instead.
+
 The program writes that one line to entry.txt in the output directory
 (MAKEFUN_OUTPUT_DIR, default /output). A command-line argument may
 name the directory instead, but the grader passes none.
